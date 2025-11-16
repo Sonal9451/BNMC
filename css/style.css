@@ -1,0 +1,375 @@
+body,html{
+    overflow-x: hidden;
+}
+
+.smi {
+    margin: 0 5px;
+    height: 30px;
+    width: 30px;
+    /*border: 1px solid red;*/
+    border-radius: 50%;
+    text-align: center;
+}
+
+.border-bottom-maroon {
+    border-bottom: 2px dotted maroon;
+}
+
+.text-maroon {
+    color: maroon;
+    text-decoration: none;
+}
+
+.btn-maroon {
+    background-color: maroon;
+    color: white;
+}
+
+.btn-maroon:hover {
+    background-color: maroon;
+    color: white;
+}
+
+.bg-maroon {
+    background-color: maroon;
+    color: white;
+}
+
+.marquee-bg {
+    background-color: #F0F9CC;
+    
+}
+.mbox
+{
+    text-align: center;
+    background-color: #FFA500;
+}
+
+.border-dashed-maroon {
+    border-top: 2px dashed maroon;
+    border-bottom: 2px dashed maroon;
+}
+
+.heading::after {
+    content: '';
+    height: 4px;
+    width: 50px;
+    background-color: green;
+    position: absolute;
+    margin-top: 45px;
+    left: 50%;
+
+}
+
+.heading::before {
+    content: '';
+    height: 1px;
+    width: 110px;
+    background-color: gray;
+    position: absolute;
+    margin-top: 46px;
+    left: 48%;
+}
+
+.pm {
+    height: 380px;
+    background: linear-gradient(90deg, rgba(150, 0, 0, 0.9), rgba(150, 0, 0, 0.9)), url('../images/9.jpeg');
+    background-position: center;
+    background-size: cover;
+}
+
+
+swiper-container {
+    width: 100%;
+    height: 100%;
+}
+
+swiper-slide {
+    text-align: center;
+    font-size: 18px;
+    background: #444;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+swiper-slide img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.sis {
+    height: 320px;
+    background: linear-gradient(90deg, rgba(150, 0, 0, 0.5), rgba(150, 0, 0, 0.5)), url('../images/9.jpeg');
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.edi {
+    height: 90px;
+    width: 90px;
+    font-size: 47px;
+    text-align: center;
+    color: maroon;
+}
+
+.border-border-maroon {
+    border: 1px solid maroon;
+    border-radius: 50%;
+}
+
+/* swiper 2 */
+.tis {
+    height: 550px;
+    background: linear-gradient(90deg, rgba(150, 0, 0, 0.5), rgba(150, 0, 0, 0.5)), url('../images/9.jpeg');
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+
+.footer-anchor {
+    color: white;
+    text-decoration: none;
+}
+
+.footer-anchor:hover {
+    color: orange;
+}
+
+.footer-anchor-last {
+    color: white;
+    text-decoration: none;
+}
+
+.border-border-bottom {
+    border-bottom: 2px solid white;
+}
+
+.copyright {
+    background-color: rgb(93, 19, 19);
+}
+
+.nav-first:hover {
+    color: green;
+}
+
+.image {
+    max-height: 140px;
+    width: 110px;
+    object-fit: cover;
+
+}
+
+.test-images {
+    max-height: 150px;
+    max-width: 150px;
+    border: 1ps solid;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.dropdown-item {
+    color: white;
+}
+
+.dropdown-item:hover {
+    background-color: transparent;
+    color: green;
+}
+
+.box {
+    height: 250px;
+    max-width: 400px;
+    overflow: hidden;
+}
+
+.box img {
+    height: 100%;
+    transition: 0.4s ease-in;
+}
+
+.icon {
+    position: absolute;
+    margin-top: -50px;
+    margin-left: 20px;
+    color: white;
+    display: none;
+}
+
+.box:hover img {
+    transform: scale(1.1);
+    opacity: 0.7;
+}
+
+.box:hover .icon {
+    display: block;
+}
+
+.btne {
+    position: fixed;
+    top: 350px;
+    transform: rotate(90deg);
+    left: -50px;
+    animation: blink 2s infinite;
+}
+
+.btnb {
+    position: fixed;
+    top: 550px;
+    transform: rotate(-90deg);
+    right: -62px;
+    animation: blink 2s infinite;
+}
+
+@keyframes blink {
+    0% {}
+
+    50% {
+        background-color: maroon;
+        color: white;
+    }
+
+    75% {
+        background-color: rgb(237, 183, 5);
+        color: maroon;
+    }
+
+    100% {
+        background-color: maroon;
+        color: white;
+    }
+}
+
+.btn-arrow {
+    position: fixed;
+    bottom: 20px;
+    right: 30px;
+}
+
+
+.dropdown-menu {
+    box-shadow:
+        inset 0 5px 0px white, inset 0px -5px 0px white;
+    border-radius: 0px;
+}
+
+.nav-item.dropdown:hover .dropdown-menu {
+    display: block;
+}
+
+.text-justify {
+    text-align: justify;
+}
+
+.about-image {
+    height: 250px;
+    width: 350px;
+}
+
+.about-content {
+    position: relative;
+    animation: mymove 2s ease-in;
+    /* animation-delay: 2s; */
+}
+
+@keyframes mymove {
+    from {
+        left: -150px;
+    }
+
+    to {
+        left: 5px;
+    }
+}
+
+.nav-link {
+    color: white;
+}
+
+.navbar .nav-link:hover {
+    color: green !important;
+}
+
+.static {
+    position: relative;
+    animation: my 1s;
+}
+
+@keyframes my {
+    from {
+        top: -150px;
+    }
+
+    to {
+        top: 5px;
+    }
+}
+
+.static-down {
+    position: relative;
+    animation: move 1s;
+}
+
+@keyframes move {
+    from {
+        top: 150px;
+    }
+
+    to {
+        top: -5px;
+    }
+}
+
+.edi:hover
+{
+    background-color:rgb(199, 217, 243);
+}
+
+/* about section */
+
+.ais {
+    height: 250px;
+    background: linear-gradient(90deg, rgba(150, 0, 0, 0.5), rgba(150, 0, 0, 0.5)), url('../images/9.jpeg');
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+
+.establish
+{
+    font-size: 30px;
+}
+
+/* about section */
+
+/* principal section */
+
+.principal-image
+{
+    height: 350px;
+    width: 400px;
+}
+
+
+/* principal section */
+
+
+/* ncc */
+
+.ncc-image
+{
+    height: 300px;
+    /* width: 500px; */
+}
+
+/* ncc */
+
+.navb
+{
+    border-bottom: 3px solid black;
+}
